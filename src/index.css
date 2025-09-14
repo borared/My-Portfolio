@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+body {
+	background: black;
+}
+
+
+#work img:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+    filter: brightness(50%);
+}
+#Work img {
+    transition: all 0.3s ease-in-out;
+}
+
+#me img:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+#naek img{
+    transition: all 0.3s ease-in-out;
+}
+
+.wrapper{
+    display: flex;
+    margin-top: 100px;
+    width: 400px;
+    height: 670px;
+    border-radius: 15px;
+    box-shadow: 2px solid rgb(249, 249, 253);
+    font-weight:600;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    z-index: 1;
+    background-color: black;
+}
+
+
+
+.chat{
+    margin-top: 20px;
+    padding-left: 30px;
+    font-size: 17px;
+}
+
+.int{
+    width: 340px;
+    height: 300px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 10px;
+    
+}
+
+.int input{
+    margin-top: 10px;
+    padding-left: 15px;
+    width: 100%;
+    
+}
+
+.message{
+    margin-top: 50px;
+}
+
+.Input input{
+    margin-top: 15px;
+    border: none;
+    background: transparent;
+    font-weight: 400;
+    width: 100%;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    margin-top: -60px;
+    
+}
+
+.wrap{
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+
+.loader{
+    display: flex;
+    justify-content: center;
+    margin-top: 140px;
+    flex: 3;
+    z-index: -1;
+}
+
+.Social{
+    background-color: orange;
+    margin-top: 10px;
+    width: 340px;
+    margin-left: 30px;
+    border-radius: 10px;
+    height: 70;
+    cursor: pointer;
+}
+
+.let{
+    font-size: 25px;
+}
+
+.InputName input{
+    margin-top: 15px;
+    border: none;
+    background: transparent;
+    font-weight: 400;
+    width: 100%;
+    
+}
+
+.InputName{
+    margin-bottom: 20px;
+}
+
+.sms{
+    padding: 10px 20px;
+}
+
+
